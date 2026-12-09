@@ -49,13 +49,13 @@ export class Renderer {
 
   private loadAssets(): void {
     const hero = new Image();
-    hero.src = '/src/assets/images/volleyball_title_hero_1791120452344.jpg';
+    hero.src = new URL('./assets/images/volleyball_title_hero_1791120452344.jpg', import.meta.url).href;
     hero.onload = () => {
       this.titleHeroImg = hero;
     };
 
     const trophy = new Image();
-    trophy.src = '/src/assets/images/volleyball_tournament_cup_1791120475016.jpg';
+    trophy.src = new URL('./assets/images/volleyball_tournament_cup_1791120475016.jpg', import.meta.url).href;
     trophy.onload = () => {
       this.trophyImg = trophy;
     };

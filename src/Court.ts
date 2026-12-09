@@ -24,7 +24,7 @@ export class Court {
 
   private initStadiumImage(): void {
     const img = new Image();
-    img.src = '/src/assets/images/volleyball_arena_stadium_1791120464495.jpg';
+    img.src = new URL('./assets/images/volleyball_arena_stadium_1791120464495.jpg', import.meta.url).href;
     img.onload = () => {
       this.stadiumImage = img;
     };
